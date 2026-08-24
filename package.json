@@ -1,0 +1,14 @@
+{
+  "name": "04-wallet-relationship-analyzer",
+  "version": "1.0.0",
+  "description": "Find shared counterparties and funding-source overlaps from wallet CSV",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "analyze": "node src/index.js analyze"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
